@@ -1,0 +1,86 @@
+{
+  "projectType": "general",
+  "projectName": "Local GPT for Obsidian",
+  "projectDescription": "Privacy-focused AI assistant for Obsidian with local LLM support, RAG capabilities, and vision features",
+  "theme": "palm",
+  "primaryColor": "#906bda",
+  "lightColor": "#906bda",
+  "darkColor": "#6c6484",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/context-menu",
+              "features/action-palette",
+              "features/enhanced-actions",
+              "features/vision-support",
+              "features/community-actions"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/ai-providers-setup",
+              "guides/creating-custom-actions",
+              "guides/prompt-templating",
+              "guides/hotkeys"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "advanced/rag-system",
+              "advanced/context-limits",
+              "advanced/localization",
+              "advanced/troubleshooting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core",
+            "pages": [
+              "api/settings",
+              "api/actions",
+              "api/interfaces"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Local and cloud AI provider support (Ollama, OpenAI-compatible APIs)",
+    "Context menu and Action Palette for quick AI assistance",
+    "RAG (Retrieval-Augmented Generation) with links, backlinks, and PDF files",
+    "Vision support for analyzing images",
+    "Community actions library with auto-updates",
+    "Customizable actions with prompt templating",
+    "Multi-language support (11 languages)",
+    "Privacy-focused with offline capability"
+  ],
+  "publicApiSurface": [
+    "LocalGPTSettings interface",
+    "LocalGPTAction interface",
+    "Action creation and customization",
+    "RAG processing functions",
+    "Prompt templating keywords ({{=SELECTION=}}, {{=CONTEXT=}})",
+    "AI Providers integration",
+    "Community actions API"
+  ]
+}
